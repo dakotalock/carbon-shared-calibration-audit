@@ -1,0 +1,20 @@
+{
+  "bias": [-10, 10],
+  "fixed_cost": 0,
+  "threshold": 0,
+  "anchor_radius": 1,
+  "quantities": {
+    "captured_and_stored": {
+      "weight": 1,
+      "physical": [0, 200],
+      "reports": [
+        {"reading": 100, "loading": 1, "radius": 1},
+        {"reading": 100, "loading": 1, "radius": 1}
+      ]
+    },
+    "emissions": {
+      "weight": -1,
+      "physical": [94, 94]
+    }
+  }
+}
